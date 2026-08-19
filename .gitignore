@@ -1,0 +1,13 @@
+node_modules
+devhome/
+logs/
+run/
+.playwright-mcp/
+probe/*.png
+probe/*.jpg
+
+# 本机/内网材料，不进公开仓库
+plan.md
+summary.md
+evidence/
+start-dev.sh
